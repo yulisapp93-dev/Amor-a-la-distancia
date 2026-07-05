@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Amor No Conoce Distancias</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fad0c4,#a18cd1);
+background-size:400% 400%;
+animation:fondo 12s infinite alternate;
+color:white;
+overflow-x:hidden;
+}
+
+@keyframes fondo{
+0%{background-position:left;}
+100%{background-position:right;}
+}
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero{
+background:rgba(255,255,255,.15);
+padding:50px;
+border-radius:30px;
+backdrop-filter:blur(12px);
+box-shadow:0 20px 50px rgba(0,0,0,.3);
+max-width:850px;
+animation:aparecer 2s;
+}
+
+@keyframes aparecer{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.hero h1{
+font-size:60px;
+font-family:'Dancing Script',cursive;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:15px 35px;
+background:white;
+color:#ff4b7d;
+text-decoration:none;
+border-radius:50px;
+font-weight:bold;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+background:#ff4b7d;
+color:white;
+}
+
+section{
+padding:90px 10%;
+}
+
+.titulo{
+text-align:center;
+font-size:42px;
+margin-bottom:60px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,.15);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(8px);
+transition:.4s;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.04);
+}
+
+.card h3{
+margin-bottom:15px;
+font-size:24px;
+}
+
+.card p{
+line-height:1.8;
+}
+
+.timeline{
+display:grid;
+gap:30px;
+}
+
+.item{
+display:flex;
+gap:20px;
+align-items:flex-start;
+background:rgba(255,255,255,.15);
+padding:25px;
+border-radius:20px;
+}
+
+.numero{
+width:60px;
+height:60px;
+border-radius:50%;
+background:white;
+color:#ff4b7d;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+font-weight:bold;
+}
+
+.frase{
+margin-top:60px;
+padding:60px;
+text-align:center;
+background:rgba(255,255,255,.12);
+border-radius:30px;
+font-size:30px;
+font-family:'Dancing Script',cursive;
+line-height:1.8;
+}
+
+footer{
+text-align:center;
+padding:40px;
+background:rgba(0,0,0,.2);
+}
+
+.corazon{
+position:fixed;
+font-size:20px;
+animation:caer linear infinite;
+top:-10%;
+opacity:.7;
+pointer-events:none;
+}
+
+@keyframes caer{
+to{
+transform:translateY(120vh) rotate(360deg);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>❤️ El Amor No Conoce Distancias ❤️</h1>
+
+<p>
+
+El verdadero amor no se mide por los kilómetros que separan a dos personas,
+sino por el esfuerzo, la confianza y el compromiso que ambos ponen cada día
+para seguir construyendo una historia juntos.
+
+</p>
+
+<a href="#amor" class="btn">Descubrir Más</a>
+
+</div>
+
+</header>
+
+<section id="amor">
+
+<h2 class="titulo">💖 Los Pilares del Amor</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>❤️ Confianza</h3>
+<p>
+La confianza es la base de cualquier relación. Significa creer en la otra persona,
+respetar su espacio y actuar siempre con honestidad.
+</p>
+</div>
+
+<div class="card">
+<h3>🗣 Comunicación</h3>
+<p>
+Hablar diariamente, expresar sentimientos y escuchar con atención fortalece el vínculo
+incluso cuando existen miles de kilómetros de distancia.
+</p>
+</div>
+
+<div class="card">
+<h3>🤝 Respeto</h3>
+<p>
+Aceptar las diferencias, apoyar los sueños y valorar a la otra persona permite que
+la relación crezca de forma sana.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">🌹 Cómo Fortalecer una Relación</h2>
+
+<div class="timeline">
+
+<div class="item">
+<div class="numero">1</div>
+<div>
+<h3>Dedicar Tiempo</h3>
+<p>
+No importa cuán ocupados estén; unos minutos de conversación sincera pueden hacer una gran diferencia.
+</p>
+</div>
+</div>
+
+<div class="item">
+<div class="numero">2</div>
+<div>
+<h3>Demostrar Amor</h3>
+<p>
+Los pequeños detalles, palabras bonitas y gestos inesperados mantienen viva la ilusión.
+</p>
+</div>
+</div>
+
+<div class="item">
+<div class="numero">3</div>
+<div>
+<h3>Resolver Conflictos</h3>
+<p>
+Las diferencias deben convertirse en oportunidades para crecer, nunca en motivos para rendirse.
+</p>
+</div>
+</div>
+
+<div class="item">
+<div class="numero">4</div>
+<div>
+<h3>Compartir Metas</h3>
+<p>
+Soñar juntos crea motivación y fortalece el compromiso de seguir construyendo un futuro en pareja.
+</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">🌍 Cómo Mantener una Relación a Distancia</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📞 Hablen Todos los Días</h3>
+<p>
+Una llamada o videollamada mantiene viva la conexión emocional.
+</p>
+</div>
+
+<div class="card">
+<h3>🎁 Sorpréndanse</h3>
+<p>
+Cartas, regalos, mensajes inesperados o canciones favoritas hacen sentir cerca a quien está lejos.
+</p>
+</div>
+
+<div class="card">
+<h3>📅 Planeen el Futuro</h3>
+<p>
+Hablar sobre el próximo encuentro o los proyectos juntos da esperanza y fortalece la relación.
+</p>
+</div>
+
+<div class="card">
+<h3>💞 Mantengan la Confianza</h3>
+<p>
+La distancia jamás debe ser más fuerte que el amor cuando existe respeto y sinceridad.
+</p>
+</div>
+
+</div>
+
+<div class="frase">
+
+"El amor verdadero no cuenta los kilómetros,
+cuenta los momentos, los esfuerzos,
+la confianza y las promesas que se cumplen con el corazón."
+
+❤️
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>✨ Gracias por visitar esta página ✨</h2>
+
+<br>
+
+<p>
+Creado por:
+<strong>INGRID DANIELA PRIETO GORDILLO</strong>
+</p>
+
+<br>
+
+<p>
+"El amor es la única fuerza capaz de unir dos corazones,
+sin importar la distancia."
+</p>
+
+</footer>
+
+<script>
+
+function crearCorazon(){
+
+const corazon=document.createElement("div");
+
+corazon.classList.add("corazon");
+
+corazon.innerHTML="❤️";
+
+corazon.style.left=Math.random()*100+"vw";
+
+corazon.style.animationDuration=(Math.random()*4+4)+"s";
+
+corazon.style.fontSize=(Math.random()*20+15)+"px";
+
+document.body.appendChild(corazon);
+
+setTimeout(()=>{
+corazon.remove();
+},8000);
+
+}
+
+setInterval(crearCorazon,300);
+
+</script>
+
+</body>
+</html>
